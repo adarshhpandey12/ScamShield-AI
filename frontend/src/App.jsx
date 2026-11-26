@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import "./App.css";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://scamshield-ai-svtw.onrender.com";
 const TOKEN_KEY = "scamshield_token";
 const USER_KEY = "scamshield_user";
 
