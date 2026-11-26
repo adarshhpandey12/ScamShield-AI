@@ -1,0 +1,19 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Database
+backend/scamshield.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend
+node_modules/
+dist/
