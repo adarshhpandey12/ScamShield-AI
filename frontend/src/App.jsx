@@ -327,7 +327,7 @@ const checkBackend = useCallback(async () => {
       const payload =
         authMode === "signup"
           ? {
-              full_name: fullName.trim(),
+             name: fullName.trim(),
               email: authEmail.trim(),
               password: authPassword,
             }
